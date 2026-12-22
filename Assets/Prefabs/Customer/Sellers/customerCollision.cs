@@ -33,7 +33,7 @@ public bool contact = false;
 
     void Update()
     {
-        if (!contact || !customerHasRelike) return;
+        if (!contact || !customerHasRelike) return;// si estas condiciones no son true, no carga el codigo dentro de las llaves.
         
         if (Keyboard.current.eKey.wasPressedThisFrame)//aceptar compra
         {
