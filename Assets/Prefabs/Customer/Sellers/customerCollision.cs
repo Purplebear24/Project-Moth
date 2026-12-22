@@ -37,7 +37,7 @@ public bool contact = false;
         
         if (Keyboard.current.eKey.wasPressedThisFrame)//aceptar compra
         {
-            if (acept == false || deny == true)
+            if (acept == false || deny == true)//deny deberia empezar como true y acept como falso para poder editarlo segun nuestra decision.
             {
                 Debug.Log ("This one have a price of 100");
                 acept = true;
