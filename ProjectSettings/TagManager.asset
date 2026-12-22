@@ -4,9 +4,8 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Customer
-  - Undefined
   - relike
+  - customer
   layers:
   - Default
   - TransparentFX
